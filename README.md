@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi there, I'm Divyam Prakash Thakur 👋
 
-<!--
-**divyamthakur01/divyamthakur01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Developer & Technology Enthusiast
 
-Here are some ideas to get you started:
+Currently working as an **Operations Specialist**, with a passion for technology, software development, and building practical digital solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+
+- 💼 Working as an Operations Specialist.
+- 💻 Interested in software and web application development.
+- 🛠️ Building practical digital solutions and business applications.
+- 📊 Interested in process automation, database management, and operational efficiency.
+- 🌱 Continuously learning new technologies and improving my development skills.
+- 🎯 Passionate about turning real-world challenges into technology-driven solutions.
+
+### 🧰 Technologies & Tools
+
+- HTML
+- CSS
+- JavaScript
+- React
+- Git & GitHub
+
+### 📌 Featured Projects
+
+Building and exploring software projects focused on business applications, automation, and productivity.
+
+### 🤝 Connect With Me
+
+- **GitHub:** [divyamthakur01](https://github.com/divyamthakur01)
+- **LinkedIn:** [Divyam Prakash Thakur](https://www.linkedin.com/in/divyam-prakash-thakur-424a6b330/)
+
+---
+
+⭐ Thanks for visiting my profile!
