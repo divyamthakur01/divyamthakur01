@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="github-banner.png" width="100%" alt="Divyam Prakash Thakur">
-</p>
 # Hi there, I'm Divyam Prakash Thakur 👋
 
 ### Software Developer & Technology Enthusiast
